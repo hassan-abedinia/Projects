@@ -1,0 +1,24 @@
+Signal,Address,Data type,Direction,Comment
+At exit,%I0.0,Bool,Input,Exit sensor (normally closed)
+Start,%I0.1,Bool,Input,Start pushbutton
+Reset,%I0.2,Bool,Input,Reset pushbutton
+Stop,%I0.3,Bool,Input,Stop pushbutton (normally closed)
+Emergency stop,%I0.4,Bool,Input,Emergency stop (normally closed)
+Auto,%I0.5,Bool,Input,Auto mode selector
+Manual,%I0.6,Bool,Input,Manual mode selector (not implemented)
+Entry conveyor,%Q0.0,Bool,Output,Entry conveyor motor
+Stop blade,%Q0.1,Bool,Output,Not used
+Exit conveyor,%Q0.2,Bool,Output,Exit conveyor motor
+Sorter 1 turn,%Q0.3,Bool,Output,Sorter 1 turn (raw material)
+Sorter 1 belt,%Q0.4,Bool,Output,Sorter 1 belt
+Sorter 2 turn,%Q0.5,Bool,Output,Sorter 2 turn (blue)
+Sorter 2 belt,%Q0.6,Bool,Output,Sorter 2 belt
+Sorter 3 turn,%Q0.7,Bool,Output,Sorter 3 turn (green)
+Sorter 3 belt,%Q1.0,Bool,Output,Sorter 3 belt
+Start light,%Q1.1,Bool,Output,Start lamp
+Reset light,%Q1.2,Bool,Output,Reset lamp (fault indication)
+Stop light,%Q1.3,Bool,Output,Stop lamp
+Vision sensor,%IW30,Int,Input,"1/4 raw, 3 blue, 6 green"
+Counter Raw,%QW30,Int,Output,Raw material counter
+Counter Blue,%QW32,Int,Output,Blue counter
+Counter Green,%QW34,Int,Output,Green counter
